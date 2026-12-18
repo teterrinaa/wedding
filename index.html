@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f1e8">
+    <meta name="description" content="Приглашение на свадьбу Полины и Юрия. 14 августа 2027 года.">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Полина и Юрий · 14 августа 2027</title>
+    <link rel="icon" href="assets/wax-seal.png" type="image/png">
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="content.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="envelope" id="envelope" hidden aria-label="Конверт с приглашением">
+      <div class="envelope__paper" aria-hidden="true"></div>
+      <div class="envelope__sleeve">
+        <div class="envelope__fold envelope__fold--left" aria-hidden="true"></div>
+        <div class="envelope__fold envelope__fold--right" aria-hidden="true"></div>
+        <div class="envelope__fold envelope__fold--bottom" aria-hidden="true"></div>
+      </div>
+      <div class="envelope__flap-holder">
+        <div class="envelope__flap">
+          <div class="envelope__flap-face envelope__flap-face--front" aria-hidden="true"></div>
+          <div class="envelope__flap-face envelope__flap-face--back" aria-hidden="true"></div>
+          <p class="envelope__label">Особенное письмо для Вас</p>
+          <button class="seal" id="open-invitation" type="button" aria-label="Нажмите на сургучную печать, чтобы открыть приглашение">
+            <img src="assets/wax-seal.png" width="160" height="160" alt="Сургучная печать" fetchpriority="high">
+          </button>
+        </div>
+      </div>
+      <p class="envelope__hint">Нажмите на печать, чтобы открыть</p>
+    </div>
+
+    <div id="invitation">
+      <header class="site-header wrap">
+        <a class="monogram" href="#top" aria-label="Полина и Юрий — в начало">П<span>&</span>Ю</a>
+        <button class="music-toggle" id="music-toggle" type="button" aria-label="Музыку добавим позже" aria-pressed="false" title="Музыку добавим позже" disabled>
+          <span class="music-note" aria-hidden="true">♫</span>
+        </button>
+      </header>
+
+      <main>
+        <section class="hero wrap" id="top" aria-labelledby="guest-names">
+          <div class="hero__backdrop" aria-hidden="true"><span>Свадебное</span><span>приглашение</span></div>
+          <p class="hero__eyebrow eyebrow">Приглашение на свадьбу</p>
+          <div class="hero__greeting">
+            <p class="script hero__salutation" id="guest-greeting">Дорогие</p>
+            <h1 id="guest-names" tabindex="-1">гости</h1>
+            <p class="hero__caption">Будем счастливы разделить этот день с вами</p>
+          </div>
+          <a class="hero__scroll" href="#invitation-text" aria-label="Читать приглашение"><span aria-hidden="true">↓</span></a>
+        </section>
+
+        <section class="invitation-section section wrap" id="invitation-text" aria-labelledby="invitation-heading">
+          <div class="invitation-section__copy reveal">
+            <h2 class="section-heading" id="invitation-heading">Приглашаем вас<span class="script">на нашу свадьбу</span></h2>
+            <div class="body-copy" id="invitation-copy">
+              <p>Совсем скоро в нашей жизни наступит особенный день — день рождения нашей семьи.</p>
+              <p>Мы будем счастливы, если вы проведёте его вместе с нами.</p>
+            </div>
+            <p class="couple-signature" id="couple-names">Полина <span class="script">и</span> Юрий</p>
+          </div>
+          <figure class="photo-frame reveal">
+            <div class="photo-frame__image" id="couple-photo">
+              <span class="photo-frame__placeholder">Место для<br><span class="script">нашей фотографии</span></span>
+            </div>
+            <figcaption>Наш день. Наша маленькая вечность.</figcaption>
+          </figure>
+        </section>
+
+        <section class="calendar-section section" id="date" aria-labelledby="calendar-heading">
+          <div class="wrap">
+            <h2 class="section-heading section-heading--center reveal" id="calendar-heading">Сохраните<span class="script">эту дату</span></h2>
+            <div class="calendar reveal" aria-label="Календарь на август 2027 года">
+              <div class="calendar__heading"><span>Август</span><span>2027</span></div>
+              <div class="calendar__weekdays" aria-hidden="true"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div>
+              <div class="calendar__days" id="calendar-days" role="list" aria-label="Дни августа 2027 года"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="location-section section wrap" id="location" aria-labelledby="location-heading">
+          <h2 class="section-heading reveal" id="location-heading">Место<span class="script">нашей встречи</span></h2>
+          <div class="location-card location-card--text reveal" id="venue-card">
+            <div class="location-card__visual" id="venue-photo" hidden></div>
+            <div class="location-card__details">
+              <p class="eyebrow">Ждём вас</p>
+              <h3 id="venue-name">База отдыха «Бригантина»</h3>
+              <p id="venue-address">Липецкая область, Грязинский район, Казинский сельсовет, село Казинка</p>
+              <a class="text-link" id="venue-map" href="#location" hidden target="_blank" rel="noopener noreferrer">Построить маршрут <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </section>
+
+        <section class="schedule-section section wrap" id="schedule" aria-labelledby="schedule-heading">
+          <h2 class="section-heading reveal" id="schedule-heading">Программа<span class="script">нашего дня</span></h2>
+          <div class="schedule-placeholder reveal" id="schedule-content"><span class="schedule-placeholder__line" aria-hidden="true"></span><p>Детали этого дня<br><span class="script">появятся здесь чуть позже</span></p><span class="schedule-placeholder__line" aria-hidden="true"></span></div>
+        </section>
+
+        <section class="dresscode-section section" id="dresscode" aria-labelledby="dresscode-heading">
+          <div class="dresscode-section__inner wrap">
+            <h2 class="section-heading reveal" id="dresscode-heading">Поддержите наш<span class="script">дресс-код</span></h2>
+            <div class="dresscode-section__details reveal" id="dresscode-content">
+              <div class="dresscode-group">
+                <h3>Леди,</h3>
+                <p>Мы не задаём определённую палитру — будем рады вашему индивидуальному стилю.</p>
+                <p class="dresscode-group__emphasis"><strong>Пожалуйста, избегайте красного, белого и чёрного в одежде.</strong></p>
+              </div>
+              <div class="dresscode-group">
+                <h3>Джентльмены,</h3>
+                <p>Для вас ограничений по цветам нет. Главное — чувствовать себя комфортно.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="countdown-section section wrap" aria-labelledby="countdown-heading">
+          <h2 class="section-heading section-heading--center reveal" id="countdown-heading">До нашего дня<span class="script">осталось</span></h2>
+          <div class="countdown reveal" id="countdown" role="timer" aria-label="Обратный отсчёт до 14 августа 2027 года, 15:00 по Москве">
+            <div><span class="countdown__number" id="countdown-days">—</span><span class="countdown__label">дней</span></div><span class="countdown__separator" aria-hidden="true">:</span>
+            <div><span class="countdown__number" id="countdown-hours">—</span><span class="countdown__label">часов</span></div><span class="countdown__separator" aria-hidden="true">:</span>
+            <div><span class="countdown__number" id="countdown-minutes">—</span><span class="countdown__label">минут</span></div><span class="countdown__separator" aria-hidden="true">:</span>
+            <div><span class="countdown__number" id="countdown-seconds">—</span><span class="countdown__label">секунд</span></div>
+          </div>
+          <p class="countdown-section__message" id="countdown-message" hidden>Этот день настал!</p>
+        </section>
+
+        <section class="wishes-section section wrap" id="wishes" aria-labelledby="wishes-heading">
+          <h2 class="section-heading reveal" id="wishes-heading">Пожелания<span class="script">от всего сердца</span></h2>
+          <div class="wishes-section__copy reveal" id="wishes-content"><p class="wishes-section__closing"><strong>Ваше присутствие —<br>лучший подарок для нас!</strong></p></div>
+        </section>
+
+        <section class="contacts-section section" id="contacts" aria-labelledby="contacts-heading">
+          <div class="wrap">
+            <h2 class="section-heading reveal" id="contacts-heading">Всегда<span class="script">на связи</span></h2>
+            <div class="contact-grid reveal" id="contact-list">
+              <div class="contact-card"><p class="eyebrow">Невеста</p><h3>Полина</h3><span class="contact-card__placeholder">Контакт добавим позже</span></div>
+              <div class="contact-card"><p class="eyebrow">Жених</p><h3>Юрий</h3><span class="contact-card__placeholder">Контакт добавим позже</span></div>
+            </div>
+          </div>
+        </section>
+
+        <footer class="site-footer wrap">
+          <div class="farewell reveal">
+            <p class="farewell__backdrop"><span>Будем рады</span><span>видеть вас</span><span>на нашем</span><span>празднике</span></p>
+            <p class="farewell__greeting script">До<br>встречи!</p>
+          </div>
+          <div class="site-footer__signature"><span>Полина <span class="script">и</span> Юрий</span><span>14 · 08 · 2027</span></div>
+          <button class="text-link replay-button" id="replay-envelope" type="button" hidden>Открыть письмо ещё раз <span aria-hidden="true">↗</span></button>
+        </footer>
+      </main>
+    </div>
+    <audio id="wedding-audio" loop preload="none"></audio>
+    <noscript><p class="noscript-note">Для персонального обращения, календаря и анимации включите JavaScript в браузере. Дата свадьбы — 14 августа 2027 года.</p></noscript>
+  </body>
+</html>
